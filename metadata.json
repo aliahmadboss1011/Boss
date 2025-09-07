@@ -1,0 +1,5 @@
+{
+  "name": "Text RPG",
+  "description": "An endlessly replayable text adventure game powered by Gemini. Every action you take shapes a unique story, creating a new world to explore with every playthrough.",
+  "requestFramePermissions": []
+}
